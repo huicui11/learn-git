@@ -1,0 +1,24 @@
+[0.286s] Invoking command in '/home/lan/ws00_helloworld/src/pkg02_helloworld_py': PYTHONPATH=/home/lan/ws00_helloworld/build/pkg02_helloworld_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lan/ws00_helloworld/install/pkg02_helloworld_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pkg02_helloworld_py build --build-base /home/lan/ws00_helloworld/build/pkg02_helloworld_py/build install --record /home/lan/ws00_helloworld/build/pkg02_helloworld_py/install.log --single-version-externally-managed install_data
+[0.396s] running egg_info
+[0.396s] writing ../../build/pkg02_helloworld_py/pkg02_helloworld_py.egg-info/PKG-INFO
+[0.396s] writing dependency_links to ../../build/pkg02_helloworld_py/pkg02_helloworld_py.egg-info/dependency_links.txt
+[0.396s] writing entry points to ../../build/pkg02_helloworld_py/pkg02_helloworld_py.egg-info/entry_points.txt
+[0.396s] writing requirements to ../../build/pkg02_helloworld_py/pkg02_helloworld_py.egg-info/requires.txt
+[0.396s] writing top-level names to ../../build/pkg02_helloworld_py/pkg02_helloworld_py.egg-info/top_level.txt
+[0.397s] reading manifest file '../../build/pkg02_helloworld_py/pkg02_helloworld_py.egg-info/SOURCES.txt'
+[0.398s] writing manifest file '../../build/pkg02_helloworld_py/pkg02_helloworld_py.egg-info/SOURCES.txt'
+[0.398s] running build
+[0.398s] running build_py
+[0.398s] copying pkg02_helloworld_py/helloworld.py -> /home/lan/ws00_helloworld/build/pkg02_helloworld_py/build/lib/pkg02_helloworld_py
+[0.398s] running install
+[0.398s] running install_lib
+[0.398s] copying /home/lan/ws00_helloworld/build/pkg02_helloworld_py/build/lib/pkg02_helloworld_py/helloworld.py -> /home/lan/ws00_helloworld/install/pkg02_helloworld_py/lib/python3.10/site-packages/pkg02_helloworld_py
+[0.399s] byte-compiling /home/lan/ws00_helloworld/install/pkg02_helloworld_py/lib/python3.10/site-packages/pkg02_helloworld_py/helloworld.py to helloworld.cpython-310.pyc
+[0.399s] running install_data
+[0.399s] running install_egg_info
+[0.400s] removing '/home/lan/ws00_helloworld/install/pkg02_helloworld_py/lib/python3.10/site-packages/pkg02_helloworld_py-0.0.0-py3.10.egg-info' (and everything under it)
+[0.400s] Copying ../../build/pkg02_helloworld_py/pkg02_helloworld_py.egg-info to /home/lan/ws00_helloworld/install/pkg02_helloworld_py/lib/python3.10/site-packages/pkg02_helloworld_py-0.0.0-py3.10.egg-info
+[0.400s] running install_scripts
+[0.411s] Installing helloworld script to /home/lan/ws00_helloworld/install/pkg02_helloworld_py/lib/pkg02_helloworld_py
+[0.412s] writing list of installed files to '/home/lan/ws00_helloworld/build/pkg02_helloworld_py/install.log'
+[0.424s] Invoked command in '/home/lan/ws00_helloworld/src/pkg02_helloworld_py' returned '0': PYTHONPATH=/home/lan/ws00_helloworld/build/pkg02_helloworld_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lan/ws00_helloworld/install/pkg02_helloworld_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pkg02_helloworld_py build --build-base /home/lan/ws00_helloworld/build/pkg02_helloworld_py/build install --record /home/lan/ws00_helloworld/build/pkg02_helloworld_py/install.log --single-version-externally-managed install_data
