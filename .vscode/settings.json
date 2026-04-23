@@ -1,0 +1,9 @@
+{
+    "python.autoComplete.extraPaths": ["/home/lan/ws01_plumbing/install/base_interfaces_demo/local/lib/python3.10/dist-packages"
+        
+    ],
+    "python.analysis.extraPaths": ["/home/lan/ws01_plumbing/install/base_interfaces_demo/local/lib/python3.10/dist-packages"
+             
+    ],
+    "cmake.sourceDirectory": "/home/lan/ws01_plumbing/src/base_interfaces_demo"
+}

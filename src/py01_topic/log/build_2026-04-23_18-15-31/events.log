@@ -1,0 +1,3 @@
+[0.000000] (-) TimerEvent: {}
+[0.000271] (-) JobUnselected: {'identifier': 'py01_topic'}
+[0.000305] (-) EventReactorShutdown: {}
